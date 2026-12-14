@@ -1,5 +1,5 @@
 # P03 — StockBridge: purchase proposals and stock review (team version)
-Members: Gabriel George Youssef Mikhail (A8HSG9), Posta Barnabás ([student ID not provided])
+Members: Gabriel George Youssef Mikhail (A8HSG9), Posta Barnabás (X98u7o)
 Course: Data-driven Application Development, MSc Data Science, University of Debrecen.
 Instructor: Marcell Beregi-Kovács (confirmed: a two-person group solves the **team** version; there is no demo).
 
